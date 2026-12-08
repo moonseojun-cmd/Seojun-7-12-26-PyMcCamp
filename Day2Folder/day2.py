@@ -4,8 +4,9 @@ print("hello from day2")
 
 ########################################################################
 # Task 1:
-for count in range(10):
+for count in range(100):
     print("hello")
+    
 
 
 

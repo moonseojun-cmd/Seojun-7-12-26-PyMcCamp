@@ -6,6 +6,11 @@ print("hello from day2")
 # Task 1:
 print("good morning, everyone")
 print("good morning, everyone")
+print("good morning, everyone")
+print("good morning, everyone")
+print("good morning, everyone")
+print("good morning, everyone")
+print("good morning, everyone")
 
 
 

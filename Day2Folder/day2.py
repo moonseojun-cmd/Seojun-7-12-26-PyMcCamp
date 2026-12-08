@@ -17,7 +17,7 @@ name = "Adam"
 
 for i in name:
     print("Give me a " + i)
-print
+print("")
 
 
      

@@ -17,7 +17,7 @@ name = "Adam"
 
 for i in name:
     print("Give me a " + i)
-print("you can do it!")
+print("who is the best??")
 
 
      

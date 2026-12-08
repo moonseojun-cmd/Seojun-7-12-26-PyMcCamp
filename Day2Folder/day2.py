@@ -25,7 +25,7 @@ print(name + "!!")
 
 ########################################################################
 # Task 3:
-for counter in range(5,10):
+for counter in range(5,11):
     print (counter)
 
         

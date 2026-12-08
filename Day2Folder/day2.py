@@ -4,7 +4,8 @@ print("hello from day2")
 
 ########################################################################
 # Task 1:
-print("good morning, everyone")
+for count in range(10):
+    
 
 
 

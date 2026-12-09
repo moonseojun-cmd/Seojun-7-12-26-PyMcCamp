@@ -26,7 +26,7 @@ print(int(var1) +(var2))
 
 name = "James"
 num_pens = 20
-print("name" + "bought num" )
+print("name" + "bought num_pens" )
 
 ########################################################################
 # Task 3:

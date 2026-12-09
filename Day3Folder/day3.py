@@ -24,7 +24,7 @@ print( var1 + str(var2))
 print(int(var1) +(var2))
 
 
-name = "James"
+name = "James" 
 num_pens = 20
 print("name" + "bought num_pens" )
 

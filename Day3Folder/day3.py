@@ -11,7 +11,7 @@ print(title)
 command = input("what is your command")
 print(command)
 
-print(title + name + "commands the peasants to" )
+print(title + name + "commands the peasants to" +  )
 
 
 

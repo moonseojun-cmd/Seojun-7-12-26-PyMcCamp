@@ -7,7 +7,7 @@ print("hello from day3")
 name =  input("what is your name: ")
 
 print(name)
-title = input("what ")
+title = input("what is your title")
 
 
 

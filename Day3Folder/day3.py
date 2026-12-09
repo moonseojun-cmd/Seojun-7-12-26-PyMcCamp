@@ -8,7 +8,7 @@ name =  input("what is your name: ")
 print(name)
 title = input("what is your title")
 print(title)
-command = input("what is your c")
+command = input("what is your command")
 
 
 

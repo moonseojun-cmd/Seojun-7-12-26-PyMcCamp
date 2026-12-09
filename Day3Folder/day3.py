@@ -21,7 +21,7 @@ print(title + name + " commands the peasants to " + command + "!")
 var1 = 50
 var2 = 20
 print( var1 + str(var2))
-print(int)
+print(int(var1) +(var2))
 
 
 ########################################################################

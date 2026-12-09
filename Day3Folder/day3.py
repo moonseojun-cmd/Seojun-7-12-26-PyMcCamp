@@ -26,7 +26,7 @@ print(int(var1) +(var2))
 
 name = "James" #string var
 num_pens = 20 #integer
-print(name + "bought"+ num_pens)
+print(name + "bought"+ str(num_pens) + "pens")
 
 ########################################################################
 # Task 3:

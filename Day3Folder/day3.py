@@ -9,6 +9,7 @@ print(name)
 title = input("what is your title")
 print(title)
 command = input("what is your command")
+print()
 
 
 

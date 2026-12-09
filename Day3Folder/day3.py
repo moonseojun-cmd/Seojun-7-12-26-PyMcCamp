@@ -11,11 +11,11 @@ print(title)
 command = input("what is the command")
 print(command)
 
-print(title + name + " commands the peasants to " + command )
+print(title + name + " commands the peasants to " + command+ "!")
 
 
 
-
+ 
 ########################################################################
 # Task 2:
 

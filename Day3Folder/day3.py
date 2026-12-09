@@ -32,7 +32,7 @@ print(name + "bought"+ str(num_pens) + "pens ")
 # Task 3:
 num1 = input("Num1: ")
 num2 = input("Num2: ")
-print(int)
+print(num1 + )
 
 
 ########################################################################

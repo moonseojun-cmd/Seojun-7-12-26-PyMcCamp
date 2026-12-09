@@ -45,7 +45,6 @@ total_cost =5 * int(num_item)
 print("The total cost of " + num_item +" Apple " +"is $" +str(total_cost))
 
 
-
 ########################################################################
 # Task 5:
 

@@ -11,7 +11,7 @@ print(title)
 command = input("what is your command")
 print(command)
 
-print(title + name + com)
+print(title + name + commands)
 
 
 

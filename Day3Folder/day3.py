@@ -40,7 +40,7 @@ print(num1 + "+" + num2 + "=" + str(int(num1) + int(num2)))
 # Task 4:
 coast_apples = 5 
 num_item = input(" How many apples are you buying? ")
-
+total_cost =5 * int
 
 
 

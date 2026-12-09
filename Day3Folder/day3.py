@@ -24,8 +24,8 @@ print( var1 + str(var2))
 print(int(var1) +(var2))
 
 
-name = "James" # string var
-num_pens = 20
+name = "James" #string var
+num_pens = 20 
 print("name" + "bought num_pens" )
 
 ########################################################################

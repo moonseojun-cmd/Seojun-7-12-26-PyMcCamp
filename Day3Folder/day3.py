@@ -30,8 +30,8 @@ print(name + "bought"+ str(num_pens) + "pens ")
 
 ########################################################################
 # Task 3:
-var1 = input("num1: ")
-var2 = input("num2: ")
+num1 = input("num1: ")
+num2 = input("num2: ")
 print(int)
 
 

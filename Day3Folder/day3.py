@@ -48,8 +48,8 @@ print("The total cost of " + num_item +" Apple " +"is $" +str(total_cost))
 
 ########################################################################
 # Task 5:
-age1 = input("How old are you")
-age2 = input("")
+age1 = input("Mary How old are you")
+age2 = input("J")
 
 ########################################################################
 # Task 6:

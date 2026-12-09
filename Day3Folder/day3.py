@@ -20,7 +20,7 @@ print(title + name + " commands the peasants to " + command + "!")
 # Task 2:
 var1 = 50
 var2 = 20
-print(var1 +var3)
+print(var1 +var2)
 
 
 ########################################################################

@@ -50,20 +50,39 @@ print("The total cost of " + num_item +" Apple " +"is $" +str(total_cost))
 # Task 5:
 age1 = input("Mary how old are you")
 age2 = input("James how old are you")
+if int(age1) > int(age2)
 
 ########################################################################
 # Task 6:
+real_pw = "passme"
 
+user_input = input( "what is the password: ")
 
+if real_pw == user_input:
+    print("Access granted")
+else:
+    print("access denied")
 
 ########################################################################
 # Task 7:
+import random
+for i in range(10):
+    num = random.randint(1,100)
 
-
+print(num)
 
 ########################################################################
 # Task 8:
+import random
+num1 = random.randint(1,10)
+num2 = random.randint(1,10)
 
+user_input = print(str(num1) + "+" +str(num2)+ "=")
+
+if int(user_input) ==sum:
+    print("You re smart")
+else:
+    print("Go see the principal")
 
 
 ########################################################################
